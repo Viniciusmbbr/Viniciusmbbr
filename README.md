@@ -189,7 +189,7 @@ Projeto de Ciência de Dados para análise do mercado de tecnologia.
 
 ---
 
-# 🎯 Objetivos para 2026
+# 🎯 Objetivos 
 
 - ✅ Conquistar minha primeira oportunidade como Desenvolvedor
 - ✅ Concluir minha formação Full Stack
