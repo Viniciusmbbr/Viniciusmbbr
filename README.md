@@ -2,7 +2,7 @@
 
 # 👋 Olá, eu sou Vinicius Moura Barros
 
-### 💻 Desenvolvedor Full Stack em formação | Backend com Python & FastAPI | Estudante de ADS
+### 💻 Desenvolvedor Full Stack  | Backend com Python & FastAPI | Estudante de ADS
 
 Apaixonado por transformar ideias em soluções reais através da tecnologia.
 
