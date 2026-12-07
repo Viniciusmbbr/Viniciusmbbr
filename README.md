@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1F6FEB,100:7C3AED&height=210&section=header&text=Vinicius%20Moura&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Front-end%20%7C%20IA%20aplicada&descSize=18&descAlignY=60" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1F6FEB,100:7C3AED&height=210&section=header&text=Vinicius%20MouraBarros&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Front-end%20%7C%20IA%20aplicada&descSize=18&descAlignY=60" width="100%" />
 
 <a href="https://github.com/Viniciusmbbr">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&width=640&height=45&lines=Construindo+aplica%C3%A7%C3%B5es+web+com+prop%C3%B3sito;Full+Stack+com+foco+em+front-end;Estudando+IA+aplicada+a+SaaS;AWS+Student+Builder+Group+Leader" alt="Typing SVG" />
