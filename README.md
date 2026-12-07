@@ -1,208 +1,224 @@
-<div align="center">
+&#x20;\<div align="center">
 
-# 👋 Olá, eu sou Vinicius Moura Barros
+# Vinicius Moura Barros
 
-### 💻 Desenvolvedor Full Stack  | Backend com Python & FastAPI | Estudante de ADS
+### Full Stack Developer | Python • FastAPI • React • AI
 
-Apaixonado por transformar ideias em soluções reais através da tecnologia.
+**Transformando ideias em software, automações e soluções inteligentes.**
 
-<br>
+\<br/>
 
-<a href="https://linkedin.com/in/vinicius-moura-barros">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
+\<a href="[https://linkedin.com/in/vinicius-moura-barros](https://linkedin.com/in/vinicius-moura-barros)">   \<img src="[https://img.shields.io/badge/LinkedIn-181818?style=for-the-badge&logo=linkedin&logoColor=84CC16](https://img.shields.io/badge/LinkedIn-181818?style=for-the-badge\&logo=linkedin\&logoColor=84CC16)" /> \</a> \<a href="[https://github.com/Viniciusmbbr](https://github.com/Viniciusmbbr)">   \<img src="[https://img.shields.io/badge/GitHub-181818?style=for-the-badge&logo=github&logoColor=84CC16](https://img.shields.io/badge/GitHub-181818?style=for-the-badge\&logo=github\&logoColor=84CC16)" /> \</a>
 
-<a href="https://github.com/Viniciusmbbr">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+\<br/>\<br/>
 
-<a href="mailto:seuemail@gmail.com">
-<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
+\<img src="[https://komarev.com/ghpvc/?username=Viniciusmbbr&style=flat-square&color=84CC16&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=Viniciusmbbr\&style=flat-square\&color=84CC16\&label=PROFILE+VIEWS)" />
 
-![](https://komarev.com/ghpvc/?username=Viniciusmbbr&style=for-the-badge&color=blue)
-
-</div>
+\</div>
 
 ---
 
-# 🚀 Sobre mim
+## 👨‍💻 Sobre mim
 
-Sou estudante de **Análise e Desenvolvimento de Sistemas** apaixonado por desenvolvimento de software e resolução de problemas.
+Sou estudante de **Análise e Desenvolvimento de Sistemas (ADS)**, com interesse em engenharia de software, desenvolvimento Full Stack e Inteligência Artificial aplicada.
 
-Atualmente desenvolvo aplicações Full Stack utilizando **Python, FastAPI, JavaScript e bancos de dados relacionais**, criando APIs escaláveis, sistemas web completos e soluções voltadas para negócios.
+Minha atuação envolve o desenvolvimento de aplicações web, APIs REST, integração com bancos de dados e construção de soluções tecnológicas voltadas para problemas reais.
 
-Tenho experiência prática em:
+Atualmente, trabalho com tecnologias como **Python, FastAPI, JavaScript, React e Node.js**, buscando desenvolver aplicações escaláveis, organizadas e eficientes.
 
-- ⚡ Desenvolvimento de APIs REST
-- 🔐 Autenticação JWT
-- 🌐 WebSockets
-- 🗄️ Modelagem de Banco de Dados
-- 📊 Dashboards e Analytics
-- 🤖 IoT utilizando MQTT
-- 📈 Análise de Dados com Python
+Também participo de iniciativas de inovação e empreendedorismo tecnológico, desenvolvendo projetos próprios e colaborando com a comunidade de tecnologia.
 
-Atualmente estou aprofundando meus conhecimentos em **Node.js, TypeScript, React, Next.js, Docker e Arquitetura de Software**, ampliando minha atuação para o desenvolvimento Full Stack moderno.
+### Atualmente
 
----
-
-# 💻 Stack Tecnológica
-
-## Backend
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=python,fastapi,nodejs,java"/>
-
-</p>
-
-## Frontend
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind"/>
-
-</p>
-
-## Banco de Dados
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=mysql,mongodb,sqlite"/>
-
-</p>
-
-## Ferramentas
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=docker,git,github,vscode"/>
-
-</p>
-
-## Data
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=py"/>
-
-Pandas • Jupyter • Streamlit
-
-</p>
+- 💼 Estagiário em desenvolvimento na WS Soluções Web.
+- ☁️ AWS Student Builder Group Leader na UniFavip Wyden.
+- 🤝 Atuação em parcerias e desenvolvimento de comunidades tecnológicas.
+- 🚀 Desenvolvendo o ADSMaestro, uma plataforma SaaS com IA para marketing digital.
+- 🎓 Graduando em Análise e Desenvolvimento de Sistemas.
 
 ---
 
-# 🏆 Projetos
+## 🛠️ Tech Stack
 
-## 💊 PharmacyERP
+### Backend & APIs
 
-Sistema completo para gestão de farmácias.
+\<p> \<img src="[https://skillicons.dev/icons?i=python,fastapi,nodejs,express,java](https://skillicons.dev/icons?i=python,fastapi,nodejs,express,java)" /> \</p>
 
-### Recursos
+### Frontend
 
-- Gestão de Produtos
-- Estoque
-- Lotes
-- Clientes
-- Fornecedores
-- Vendas
-- Dashboard
-- KPIs
-- Relatórios
-- Login JWT
+\<p> \<img src="[https://skillicons.dev/icons?i=html,css,js,react,typescript,tailwind](https://skillicons.dev/icons?i=html,css,js,react,typescript,tailwind)" /> \</p>
 
-**Tecnologias**
+### Database & ORM
 
-```
-Python
-FastAPI
-SQLAlchemy
-SQLite
-JWT
-HTML
-CSS
-JavaScript
-Chart.js
-```
+\<p> \<img src="[https://skillicons.dev/icons?i=postgres,mysql,mongodb,sqlite,prisma](https://skillicons.dev/icons?i=postgres,mysql,mongodb,sqlite,prisma)" /> \</p>
+
+### DevOps & Tools
+
+\<p>
+\<img src="[https://skillicons.dev/icons?i=docker,git,github,vscode,linux,figma](https://skillicons.dev/icons?i=docker,git,github,vscode,linux,figma)" />
+\</p>
+
+### Data & Artificial Intelligence
+
+\<p>
+\<img src="[https://skillicons.dev/icons?i=python](https://skillicons.dev/icons?i=python)" />
+\</p>
+
+`Pandas` • `Jupyter` • `Streamlit` • `LLM APIs` • `AI Integrations`
 
 ---
 
-## 🚗 CarCollision IoT
+## 🚀 Projetos em destaque
 
-Sistema inteligente de detecção de colisões utilizando IoT.
+### 🎯 ADSMaestro
 
-### Recursos
+**SaaS de Marketing Digital com Inteligência Artificial**
 
-- Comunicação MQTT
-- Monitoramento em tempo real
-- Simulação de sensores
-- Dashboard
+Plataforma voltada para gestores de tráfego, agências e empreendedores, com foco no gerenciamento de clientes, campanhas e métricas de marketing digital.
 
----
+**Principais funcionalidades planejadas:**
 
-## 🎓 Class AI
+- Gestão de clientes e contas de anúncios.
+- Centralização de campanhas e métricas.
+- Dashboard de desempenho.
+- Integração com Inteligência Artificial.
+- Automação de processos e análise de resultados.
 
-Projeto desenvolvido durante um Hackathon voltado para educação.
+**Tecnologias:** React, TypeScript, Python, FastAPI, PostgreSQL e Docker.
 
-### Objetivo
-
-Auxiliar professores na identificação de dificuldades dos alunos utilizando Inteligência Artificial e um Sistema Inteligente de Diagnóstico da Aprendizagem (SIDA).
-
----
-
-## 📊 Dados-v
-
-Projeto de Ciência de Dados para análise do mercado de tecnologia.
-
-- Empregabilidade
-- Salários
-- Tendências
-- Visualizações
+`Em desenvolvimento`
 
 ---
 
-# 📚 Atualmente Estudando
+### 💰 Fintrack
 
-- Node.js
-- TypeScript
-- React
-- Next.js
-- Tailwind CSS
-- Docker
-- Prisma ORM
-- MySQL
-- MongoDB
+**Sistema de Gestão Financeira**
 
----
+Aplicação desenvolvida para gerenciamento e acompanhamento financeiro, com foco em organização de dados e visualização de informações.
 
-# 📈 GitHub
+**Recursos:**
 
-<div align="center">
+- Controle financeiro.
+- Gerenciamento de transações.
+- Persistência de dados.
+- Visualização de informações e indicadores.
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Viniciusmbbr&show_icons=true&theme=github_dark&hide_border=true"/>
+**Tecnologias:** Node.js, Express, Prisma, SQLite e Chart.js.
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Viniciusmbbr&layout=compact&theme=github_dark&hide_border=true"/>
-
-<img src="https://streak-stats.demolab.com?user=Viniciusmbbr&theme=github-dark&hide_border=true"/>
-
-</div>
+`Projeto concluído`
 
 ---
 
-# 🎯 Objetivos 
+### 💊 PharmacyERP
 
-- ✅ Conquistar minha primeira oportunidade como Desenvolvedor
-- ✅ Concluir minha formação Full Stack
-- ✅ Evoluir o PharmacyERP para produção
-- ✅ Publicar novos projetos Open Source
-- ✅ Contribuir para a comunidade de tecnologia
+**Sistema de Gestão Farmacêutica**
+
+Sistema web para gerenciamento de operações de uma farmácia.
+
+**Recursos:**
+
+- Gestão de produtos e estoque.
+- Controle de lotes.
+- Cadastro de clientes e fornecedores.
+- Gerenciamento de vendas.
+- Dashboard e indicadores.
+- Autenticação JWT.
+
+**Tecnologias:** Python, FastAPI, SQLAlchemy, SQLite, HTML, CSS, JavaScript e Chart.js.
 
 ---
 
-<div align="center">
+### 🚗 CarCollision IoT
 
-### 💡 "Transformando ideias em soluções através da programação."
+**Sistema Inteligente de Detecção de Colisões**
 
-**Sempre aberto para oportunidades, networking e novos desafios.**
+Projeto que utiliza conceitos de Internet das Coisas para simulação e monitoramento de eventos relacionados a colisões.
 
-</div>
+**Recursos:**
+
+- Comunicação utilizando MQTT.
+- Simulação de sensores.
+- Monitoramento em tempo real.
+- Dashboard de acompanhamento.
+
+**Tecnologias:** Python, MQTT, JavaScript, HTML, CSS e Docker.
+
+---
+
+### 🎓 Class AI
+
+**Inteligência Artificial aplicada à Educação**
+
+Projeto desenvolvido durante uma experiência de inovação e hackathon, com foco na identificação de dificuldades de aprendizagem.
+
+**Objetivo:**
+Utilizar um Sistema Inteligente de Diagnóstico da Aprendizagem (SIDA) para auxiliar professores no acompanhamento do desempenho dos estudantes.
+
+---
+
+## 📚 Atualmente estudando
+
+- TypeScript e desenvolvimento Full Stack.
+- Node.js e arquitetura de APIs.
+- React e Next.js.
+- Docker e infraestrutura de aplicações.
+- Prisma ORM e modelagem de dados.
+- Inteligência Artificial Generativa.
+- Integração de LLMs em aplicações.
+- Engenharia de Software e boas práticas de desenvolvimento.
+
+---
+
+## ☁️ Comunidade & Inovação
+
+Acredito que tecnologia também significa compartilhar conhecimento e construir oportunidades.
+
+Atualmente participo de iniciativas voltadas para o desenvolvimento da comunidade tecnológica:
+
+- **AWS Student Builder Group:** liderança e organização de atividades tecnológicas na UniFavip Wyden.
+- **Comunidade AWS:** desenvolvimento de conexões e parcerias com outras comunidades.
+- **Empreendedorismo:** desenvolvimento do ADSMaestro e participação em iniciativas de inovação e pré-incubação.
+
+---
+
+## 📊 GitHub Analytics
+
+\<div align="center">
+
+\<img height="165" src="[https://github-readme-stats.vercel.app/api?username=Viniciusmbbr&show_icons=true&theme=github_dark&hide_border=true&title_color=84CC16&icon_color=84CC16&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=Viniciusmbbr\&show_icons=true\&theme=github_dark\&hide_border=true\&title_color=84CC16\&icon_color=84CC16\&include_all_commits=true)" />
+
+\<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Viniciusmbbr&layout=compact&theme=github_dark&hide_border=true&title_color=84CC16](https://github-readme-stats.vercel.app/api/top-langs/?username=Viniciusmbbr\&layout=compact\&theme=github_dark\&hide_border=true\&title_color=84CC16)" />
+
+\<br/>
+
+\<img src="[https://streak-stats.demolab.com?user=Viniciusmbbr&theme=github-dark&hide_border=true&ring=84CC16&fire=84CC16&currStreakLabel=84CC16](https://streak-stats.demolab.com?user=Viniciusmbbr\&theme=github-dark\&hide_border=true\&ring=84CC16\&fire=84CC16\&currStreakLabel=84CC16)" />
+
+\</div>
+
+---
+
+## 🎯 Objetivos
+
+- [x] Conquistar minha primeira oportunidade na área de tecnologia.
+- [x] Participar de iniciativas de liderança na comunidade AWS.
+- [ ] Evoluir o ADSMaestro para uma plataforma funcional.
+- [ ] Aprofundar conhecimentos em Engenharia de Software.
+- [ ] Desenvolver soluções com Inteligência Artificial aplicada.
+- [ ] Contribuir com projetos Open Source.
+- [ ] Evoluir profissionalmente como desenvolvedor Full Stack.
+
+---
+
+\<div align="center">
+
+### 💡 Building. Learning. Innovating.
+
+**Tecnologia, criatividade e inovação para resolver problemas reais.**
+
+\<br/>
+
+\<a href="[https://linkedin.com/in/vinicius-moura-barros](https://linkedin.com/in/vinicius-moura-barros)">
+&#x20; Vamos nos conectar!
+\</a>
+
+\</div>
