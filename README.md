@@ -1,121 +1,138 @@
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1F6FEB,100:7C3AED&height=210&section=header&text=Vinicius%20Moura&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Front-end%20%7C%20IA%20aplicada&descSize=18&descAlignY=60" width="100%" />
+
+<a href="https://github.com/Viniciusmbbr">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&width=640&height=45&lines=Construindo+aplica%C3%A7%C3%B5es+web+com+prop%C3%B3sito;Full+Stack+com+foco+em+front-end;Estudando+IA+aplicada+a+SaaS;AWS+Student+Builder+Group+Leader" alt="Typing SVG" />
+</a>
+
+<br/>
+
+<a href="https://linkedin.com/in/vinicius-moura-barros"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=58A6FF" /></a>
+<img src="https://img.shields.io/badge/Caruaru%2C%20PE-0D1117?style=for-the-badge&logo=googlemaps&logoColor=7C3AED" />
+<img src="https://komarev.com/ghpvc/?username=Viniciusmbbr&style=for-the-badge&color=1F6FEB&label=VISITAS" />
+
+</div>
+
+---
+
 ## 👨‍💻 Sobre mim
 
 Sou estudante de **Análise e Desenvolvimento de Sistemas (ADS)**, com interesse em Engenharia de Software, desenvolvimento Full Stack e Inteligência Artificial aplicada.
 
-Minha atuação envolve o desenvolvimento de aplicações web, APIs REST, integração com bancos de dados e construção de soluções tecnológicas voltadas para problemas reais.
+Desenvolvo aplicações web, APIs REST e integrações com bancos de dados, sempre buscando soluções organizadas, escaláveis e voltadas a problemas reais.
 
-Atualmente, trabalho com tecnologias como **Python, FastAPI, JavaScript, React e Node.js**, buscando desenvolver aplicações escaláveis, organizadas e eficientes.
+```yaml
+status:
+  💼 Estagiário em desenvolvimento: WS Soluções Web
+  ☁️ AWS Student Builder Group Leader: UniFavip Wyden
+  🎓 Graduando: Análise e Desenvolvimento de Sistemas
+  🧠 Estudando: IA aplicada a SaaS
+```
 
-Também participo de iniciativas de inovação tecnológica e desenvolvimento de comunidades, buscando conectar conhecimento técnico, criatividade e resolução de problemas.
+---
 
-### Atualmente
+## 🛠️ Stack
 
-- 💼 Estagiário em desenvolvimento na WS Soluções Web.
-- ☁️ AWS Student Builder Group Leader na UniFavip Wyden.
-- 🤝 Atuação em parcerias e desenvolvimento de comunidades tecnológicas.
-- 🧠 Estudando Inteligência Artificial aplicada ao desenvolvimento de aplicações SaaS.
-- 🎓 Graduando em Análise e Desenvolvimento de Sistemas.
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,python,fastapi,php,docker,sqlite,git&theme=dark" />
+
+</div>
 
 ---
 
 ## 🚀 Projetos em destaque
 
+<table>
+<tr>
+<td width="50%" valign="top">
+
 ### 💰 Fintrack
+**Gestão financeira**
 
-**Sistema de Gestão Financeira**
+Aplicação para gerenciamento e acompanhamento financeiro.
 
-Aplicação desenvolvida para gerenciamento e acompanhamento financeiro.
+`Node.js` `Express` `Prisma` `SQLite` `Chart.js`
 
-**Tecnologias:** Node.js, Express, Prisma, SQLite e Chart.js.
+✅ Concluído
 
-`Projeto concluído`
+</td>
+<td width="50%" valign="top">
 
 ### 💊 PharmacyERP
+**Gestão farmacêutica**
 
-**Sistema de Gestão Farmacêutica**
+Produtos, estoque, lotes, clientes, fornecedores, vendas, dashboard e autenticação JWT.
 
-Sistema web para gerenciamento de operações de uma farmácia.
+`Python` `FastAPI` `SQLAlchemy` `SQLite` `JavaScript` `Chart.js`
 
-**Recursos:**
-- Gestão de produtos e estoque.
-- Controle de lotes.
-- Cadastro de clientes e fornecedores.
-- Gerenciamento de vendas.
-- Dashboard e indicadores.
-- Autenticação JWT.
-
-**Tecnologias:** Python, FastAPI, SQLAlchemy, SQLite, HTML, CSS, JavaScript e Chart.js.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
 ### 🚗 CarCollision IoT
+**Detecção inteligente de colisões**
 
-**Sistema Inteligente de Detecção de Colisões**
+Simulação de sensores, comunicação MQTT, monitoramento em tempo real e dashboard.
 
-Projeto que utiliza conceitos de Internet das Coisas para simulação e monitoramento de eventos relacionados a colisões.
+`Python` `MQTT` `JavaScript` `Docker`
 
-**Recursos:**
-- Comunicação utilizando MQTT.
-- Simulação de sensores.
-- Monitoramento em tempo real.
-- Dashboard de acompanhamento.
-
-**Tecnologias:** Python, MQTT, JavaScript, HTML, CSS e Docker.
+</td>
+<td width="50%" valign="top">
 
 ### 🎓 Class AI
+**IA aplicada à educação**
 
-**Inteligência Artificial aplicada à Educação**
+Projeto de hackathon com um Sistema Inteligente de Diagnóstico da Aprendizagem (SIDA) para ajudar professores a identificar dificuldades dos alunos.
 
-Projeto desenvolvido durante uma experiência de inovação e hackathon, com foco na identificação de dificuldades de aprendizagem.
+`IA` `Hackathon`
 
-**Objetivo:**
-
-Utilizar um Sistema Inteligente de Diagnóstico da Aprendizagem (SIDA) para auxiliar professores no acompanhamento do desempenho dos estudantes.
+</td>
+</tr>
+</table>
 
 ---
 
-## 📚 Atualmente estudando
+## 📚 Estudando agora
 
-- Inteligência Artificial aplicada a aplicações SaaS.
-- Inteligência Artificial Generativa.
-- Integração de LLMs e APIs de IA.
-- Engenharia de Prompts.
-- Automação de processos com IA.
-- Node.js e arquitetura de APIs.
-- TypeScript e React.
-- Docker e infraestrutura de aplicações.
-- Engenharia de Software e boas práticas de desenvolvimento.
+`IA Generativa` · `LLMs e APIs de IA` · `Engenharia de Prompts` · `Automação com IA` · `Node.js` · `TypeScript` · `React` · `Docker` · `Boas práticas de Engenharia de Software`
 
 ---
 
 ## ☁️ Comunidade & Inovação
 
-Acredito que tecnologia também significa compartilhar conhecimento e construir oportunidades.
+Acredito que tecnologia também é compartilhar conhecimento e construir oportunidades.
 
-Atualmente participo de iniciativas voltadas para o desenvolvimento da comunidade tecnológica:
-
-- **AWS Student Builder Group:** liderança e organização de atividades tecnológicas na UniFavip Wyden.
-- **Comunidade AWS:** desenvolvimento de conexões e parcerias com outras comunidades.
-- **Inovação tecnológica:** exploração de novas tecnologias e aplicações de Inteligência Artificial em soluções de software.
+- **AWS Student Builder Group:** liderança e organização de atividades na UniFavip Wyden.
+- **Comunidade AWS:** conexões e parcerias com outras comunidades.
+- **Inovação:** exploração de novas tecnologias e IA em soluções de software.
 
 ---
 
 ## 🎯 Objetivos
 
-- [x] Conquistar minha primeira oportunidade na área de tecnologia.
-- [x] Participar de iniciativas de liderança na comunidade AWS.
-- [ ] Aprofundar conhecimentos em Engenharia de Software.
-- [ ] Desenvolver aplicações SaaS com Inteligência Artificial integrada.
-- [ ] Evoluir meus conhecimentos em Inteligência Artificial aplicada.
-- [ ] Contribuir com projetos Open Source.
-- [ ] Evoluir profissionalmente como desenvolvedor Full Stack.
+- [x] Conquistar minha primeira oportunidade na área de tecnologia
+- [x] Liderar iniciativas na comunidade AWS
+- [ ] Aprofundar conhecimentos em Engenharia de Software
+- [ ] Desenvolver SaaS com IA integrada
+- [ ] Contribuir com projetos Open Source
+- [ ] Evoluir como desenvolvedor Full Stack
 
 ---
 
+## 📊 Estatísticas
+
 <div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Viniciusmbbr&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Viniciusmbbr&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" />
+
+<br/><br/>
 
 ### 💡 Building. Learning. Innovating.
 
-**Tecnologia, criatividade e inovação para resolver problemas reais.**
-
-<a href="https://linkedin.com/in/vinicius-moura-barros">Vamos nos conectar!</a>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:1F6FEB,100:0D1117&height=120&section=footer" width="100%" />
 
 </div>
